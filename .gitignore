@@ -1,0 +1,73 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node / React
+node_modules/
+build/
+dist/
+.npm/
+
+# Local databases and Milvus data
+volumes/
+milvus/
+*.tar.gz
+*.snap
+*.sst
+*.wal
+*.log
+
+# Backups and temporary files
+*.backup*
+*.bak
+*.old
+*.swp
+*~
+__MACOSX/
+
+# macOS
+.DS_Store
+
+# Local configuration
+embedEtcd.local.yaml
+
+# Additional backup exclusions
+*.pre_research_backup
+
+# Generated Milvus configuration
+embedEtcd.yaml
+user.yaml
+standalone_embed_latest.sh
+
+# Exclude research PDFs and local data
+Gut_bot/app-backend/app-backend/research_ingestion/pdfs/
+Gut_bot/gut-bot-app/
+Gut_bot/milvus_chunks.json
+Gut_bot/script.py
+
+# Exclude generated frontend build output
+/static/
+/asset-manifest.json
+/favicon.ico
+/index.html
+/logo-256.png
+/logo-64.png
+/logo192.png
+/logo512.png
+/manifest.json
+/robots.txt
+/docker-compose.yml
+/requirements.txt
